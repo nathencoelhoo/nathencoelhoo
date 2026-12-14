@@ -1,6 +1,6 @@
 # Hi, I’m Nathen Coelho 👋
  
-I build software and test whether it actually works, including reporting the results that didn’t go my way.
+I build ambitious software, test it against real baselines, and document the results, including the failures
  
 ## Featured work
  
