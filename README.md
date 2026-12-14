@@ -20,7 +20,7 @@ I build software and test whether it actually works, including reporting the res
  
 ## Get in touch
  
-[Email](mailto:nathencoelho05@gmail.com
+(mailto:nathencoelho05@gmail.com
 [LinkedIn](https://www.linkedin.com/in/nathen-coelho-76b551368)
 <!--
 **nathencoelhoo/nathencoelhoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
